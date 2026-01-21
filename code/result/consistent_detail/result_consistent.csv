@@ -1,0 +1,8 @@
+model_name,chemistry,it,science,math,english
+LessonPlan-Agent,0.675,0.879,0.86,0.77,0.707
+ChatGPT4prompt,0.854,0.891,0.768,0.836,0.85
+self-critique,0.656,0.858,0.789,0.736,0.698
+qwen72b,0.704,0.895,0.932,0.682,0.886
+claude3-sonnet,0.673,0.833,0.743,0.83,0.765
+GPT4-FAST,0.779,0.732,0.898,0.801,0.684
+GLM-4,0.655,0.695,0.799,0.8,0.807
