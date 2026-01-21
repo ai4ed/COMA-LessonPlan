@@ -1,4 +1,4 @@
-# COMA
+# COMA-LessonPlan
 
 ## Introduction
 
